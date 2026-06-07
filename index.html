@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="converter-card">
+      <h1>Currency Converter</h1>
+      <p class="intro">Convert amounts between major currencies using live exchange rates.</p>
+
+      <div class="field-group">
+        <label for="amount">Amount</label>
+        <input id="amount" type="number" min="0" step="0.01" placeholder="Enter amount" value="1">
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label for="from-currency">From</label>
+          <select id="from-currency"></select>
+        </div>
+
+        <div class="field-group">
+          <label for="to-currency">To</label>
+          <select id="to-currency"></select>
+        </div>
+      </div>
+
+      <button id="convert-button" class="convert-button">Convert</button>
+
+      <div id="result" class="result-box" aria-live="polite">Enter values and click Convert.</div>
+      <div id="status" class="status-text"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
